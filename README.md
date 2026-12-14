@@ -1,28 +1,51 @@
 # Zhuoheng Wu
 
-I am an undergraduate in the Sino-French Mathematics Program at the School of Mathematics and Statistics, Wuhan University (2024–2028).
+Mathematics undergraduate at **Wuhan University**  
+Sino-French Mathematics Program, School of Mathematics and Statistics · 2024–2028
 
-My academic interests include algebraic number theory, algebraic geometry, and representation theory. I also explore the formalization of mathematics in Lean 4 and the use of artificial intelligence in mathematical research.
+[Research](#research) · [Activities](#academic-activities) · [Honors](#selected-honors-and-awards) · [Contact](#contact) · [GitHub](https://github.com/HenryWu0728)
+
+## Research Interests
+
+My main interests are algebraic number theory, algebraic geometry, and representation theory. I also explore how AI can help develop mathematical arguments and how Lean 4 can check their formal proofs.
 
 ## Research
 
+I initiated the four projects below. OpenAI Codex contributed substantially to the arguments, proofs, and writing, as well as to the code and formalization where applicable. Separate Codex sessions reviewed the arguments internally. **None of these manuscripts has undergone external peer review.**
+
+The [research repository](https://github.com/HenryWu0728/math) includes the manuscripts, verification instructions, and version history.
+
 ### Embedding dimension and type of Frobenius generalized numerical semigroups
 
-*December 2026 · Commutative Algebra, Numerical Semigroups*
+*Commutative algebra · December 2026*
 
-We prove Conjecture 3.5 of Bhardwaj and Cisto on the type of almost symmetric generalized numerical semigroups. More generally, we classify the possible pairs of embedding dimension and type for Frobenius generalized numerical semigroups of embedding dimension at most 3*d*. The conjecture and its sharp bounds are formally verified in Lean 4.
+How large can the type of an almost symmetric generalized numerical semigroup be if it has 2*d* + 2 minimal generators? The manuscript gives sharp bounds of 3, 2, and 1 in dimensions 1, 2, and 3, respectively, and rules out higher dimensions. The paper also classifies the possible pairs of embedding dimension and type for Frobenius generalized numerical semigroups up to embedding dimension 3*d*. The Lean 4 formalization covers Bhardwaj and Cisto’s Conjecture 3.5 and the sharp bounds.
 
-[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/type-bound/type-bound.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/type-bound) · [Lean 4 Formalization](https://github.com/HenryWu0728/math/blob/main/type-bound/TypeBound.lean) · [Original Conjecture](https://arxiv.org/abs/2505.11091)
+[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/type-bound/type-bound.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/type-bound) · [Lean 4 proof](https://github.com/HenryWu0728/math/blob/main/type-bound/TypeBound.lean) · [Original conjecture](https://arxiv.org/abs/2505.11091)
+
+### Picard groups of surfaces through a multiple curve
+
+*Algebraic geometry · December 2026*
+
+Which line bundles occur on a very general surface containing a prescribed multiple curve? The manuscript presents a proof of Brevik and Nollet’s Conjecture 5.1. Under the degree bound in Theorem 1.1, the hyperplane class and the multiple curve freely generate the Picard group. The argument is given in the paper, with a separate descent proof for a special case in Section 5.
+
+[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/multiple-curve/multiple-curve.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/multiple-curve) · [Original conjecture](https://doi.org/10.1017/nmj.2026.10139)
 
 ### Canonical powers one step below the extremal trace index
 
-*December 2026 · Commutative Algebra*
+*Commutative algebra · December 2026*
 
-We prove Conjecture 4.7 of Hoang and Matsuoka by establishing a four-family classification of numerical semigroup rings with trace index *σ*(*R*) = *v* − 2. We further determine the canonical powers, their traces and the associated fiber cone, and answer Question 4.8.
+The manuscript presents a four-family classification of numerical semigroup rings of embedding dimension *v* ≥ 4 and trace index *σ*(*R*) = *v* − 2, addressing Hoang and Matsuoka’s Conjecture 4.7. It also determines the canonical powers and their traces and addresses Question 4.8. Sections 2–4 give the general argument. The accompanying Python checker verifies 174 individual examples only.
 
-[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/trace-index/trace-index.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/trace-index) · [Original Conjecture](https://arxiv.org/abs/2610.05150)
+[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/trace-index/trace-index.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/trace-index) · [Python checker](https://github.com/HenryWu0728/math/blob/main/trace-index/verify_certificates.py) · [Original conjecture](https://arxiv.org/abs/2610.05150)
 
-*These research manuscripts were developed with the assistance of OpenAI Codex and have not yet undergone external peer review.*
+### A polylogarithmic bound for convex Wigner integrals in four dimensions
+
+*Harmonic analysis · December 2026*
+
+How fast can the integral of a Wigner distribution over a convex body grow with its volume? For a function of unit L² norm in two spatial variables and a convex body of volume *V* in four-dimensional phase space, the manuscript gives an upper bound of *C* log⁶(2 + *V*) for the absolute value of the integral. The proof uses a direction-counting argument in Section 4 to address Question 11.4 of Bennett, Gutiérrez, Nakamura, and Oliveira.
+
+[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/flandrin-wigner/flandrin-wigner.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/flandrin-wigner) · [Original question](https://doi.org/10.1017/fms.2025.10127)
 
 ## Academic Activities
 
