@@ -69,5 +69,5 @@ I work in Chinese and English and study French as part of the Sino-French Mathem
 
 [2024302011099@whu.edu.cn](mailto:2024302011099@whu.edu.cn)
 
-> *Life is good for only two things, discovering mathematics and teaching mathematics.*
-> — Siméon Denis Poisson
+> *Inventer, c’est discerner, c’est choisir.*  
+> — Henri Poincaré, *L’Invention mathématique* (1908)
