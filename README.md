@@ -3,7 +3,7 @@
 Mathematics undergraduate at **Wuhan University**  
 Sino-French Mathematics Program, School of Mathematics and Statistics · 2024–2028
 
-[Research](#research) · [Activities](#academic-activities) · [Honors](#selected-honors-and-awards) · [Contact](#contact) · [GitHub](https://github.com/HenryWu0728)
+[CV (PDF)](Zhuoheng_Wu_CV.pdf) · [Research](#research) · [Activities](#academic-activities) · [Honors](#selected-honors-and-awards) · [Contact](#contact) · [GitHub](https://github.com/HenryWu0728)
 
 ## Research Interests
 
