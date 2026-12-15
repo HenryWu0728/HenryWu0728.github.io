@@ -13,9 +13,17 @@ My main interests are algebraic number theory, algebraic geometry, and represent
 
 ## Research
 
-I initiated the four projects below. OpenAI Codex contributed substantially to the arguments, proofs, and writing, as well as to the code and formalization where applicable. Separate Codex sessions reviewed the arguments internally. **None of these manuscripts has undergone external peer review.**
+I initiated the five projects below. OpenAI Codex contributed substantially to the arguments, proofs, and writing, as well as to the code and formalization where applicable. Separate Codex sessions reviewed the arguments internally. **None of these manuscripts has undergone external peer review.**
 
 The [research repository](https://github.com/HenryWu0728/math) includes the manuscripts, verification instructions, and version history.
+
+### Integral Pythagoras numbers and root discriminants
+
+*Algebraic number theory · December 2026*
+
+Are there infinitely many pairwise non-isomorphic totally real number fields with integral Pythagoras number three? The manuscript bounds their root discriminants independently of the degree. It proves finiteness for fields of bounded degree over a subfield whose normal closure is solvable of bounded derived length. The general question remains open. Theorem C also shows that every infinite real cyclotomic field has infinite integral Pythagoras number.
+
+[Paper (PDF)](https://github.com/HenryWu0728/math/raw/main/integral-pythagoras/integral-pythagoras.pdf) · [Supplement (PDF)](https://github.com/HenryWu0728/math/raw/main/integral-pythagoras/integral-pythagoras-supplement.pdf) · [GitHub](https://github.com/HenryWu0728/math/tree/main/integral-pythagoras) · [Verification code](https://github.com/HenryWu0728/math/blob/main/integral-pythagoras/verify.py) · [Original questions](https://arxiv.org/pdf/2502.11222#page=9)
 
 ### Embedding dimension and type of Frobenius generalized numerical semigroups
 
